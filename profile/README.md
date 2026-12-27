@@ -7,7 +7,7 @@ downloaded on demand or kept available offline. Independently developed Adapters
 connect storage sources, while the application manages synchronization and
 conflict review.
 
-The first public Preview is in development.
+The first public Preview is in development. The Microsoft Store listing is pending. This page will link to the verified listing when available.
 
 ## Explore
 
@@ -36,5 +36,7 @@ The first public Preview is in development.
 Browse the relevant repository and its contribution guidance for source code,
 documentation, or issues. Use the application repository for product feedback
 and the Adapter SDK repository for developer questions.
+
+[Support](https://github.com/mirrorpulse/.github/blob/main/SUPPORT.md) · [Private reporting](https://github.com/mirrorpulse/MirrorPulse/security/advisories/new)
 
 Maintained by **MirrorPulse Team**.
